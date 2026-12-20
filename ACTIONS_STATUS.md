@@ -1,8 +1,8 @@
 # Account-wide GitHub Actions Status
 
-**Checked:** 2026-12-19 11:52 UTC  
+**Checked:** 2026-12-20 11:57 UTC  
 **Coverage:** 31 public owned repositories; active workflows with recorded runs only.  
-**Status:** 2 failing workflows · 0 running · 0 unchecked · 60 last-result successes.
+**Status:** 3 failing workflows · 0 running · 0 unchecked · 59 last-result successes.
 
 Each workflow is checked separately. A failed latest meaningful run remains visible until that workflow has a successful run. Cancelled, skipped and neutral runs do not clear an earlier failure. This is not a live check; it updates when the monitor workflow completes.
 
@@ -10,13 +10,14 @@ Workflow success reports the GitHub Actions job outcome, not proof of every thir
 
 **MegaRepo evidence:** [Hourly package audit](https://github.com/admknight/CloudstreamExtensions/actions/workflows/audit-package-integrity.yml) · [Strict full post-publication audit](https://github.com/admknight/CloudstreamExtensions/actions/workflows/verify-guarded-post-publication.yml) · [Production integrity report](https://github.com/admknight/CloudstreamExtensions/blob/builds/merge-report.json).
 
-**Latest action:** [admknight/pakistan-lunar-thursday / Update confirmed month starts](https://github.com/admknight/pakistan-lunar-thursday/actions/runs/50479561629) — success.
+**Latest action:** [admknight/CloudstreamExtensions / Verify Immutable Published Package Recovery Revisions](https://github.com/admknight/CloudstreamExtensions/actions/runs/50616153333) — success.
 
 ## Needs attention
 
 | Repository | Workflow | Last meaningful outcome | Run |
 | --- | --- | --- | --- |
 | admknight/CloudstreamExtensions | Recover Individually Reviewed Existing Packages | **failure** | [Investigate](https://github.com/admknight/CloudstreamExtensions/actions/runs/45692760781) |
+| admknight/CloudstreamExtensions | Sync Full Catalog Integrity Incidents | **failure** | [Investigate](https://github.com/admknight/CloudstreamExtensions/actions/runs/50600011660) |
 | admknight/Halodrop | CI | **failure** | [Investigate](https://github.com/admknight/Halodrop/actions/runs/50280109384) |
 
 ## All monitored workflows
@@ -24,7 +25,7 @@ Workflow success reports the GitHub Actions job outcome, not proof of every thir
 | Repository | Workflow | Latest meaningful result | Latest run |
 | --- | --- | --- | --- |
 | admknight/admknight | Generate Custom Tech Arsenal Badges | success | [Open](https://github.com/admknight/admknight/actions/runs/37885523039) |
-| admknight/admknight | Refresh profile contribution chart | success | [Open](https://github.com/admknight/admknight/actions/runs/50478193329) |
+| admknight/admknight | Refresh profile contribution chart | success | [Open](https://github.com/admknight/admknight/actions/runs/50615738469) |
 | admknight/admknight.github.io | pages-build-deployment | success | [Open](https://github.com/admknight/admknight.github.io/actions/runs/43324290702) |
 | admknight/admknight.github.io | Validate Open QS Toolkit | success | [Open](https://github.com/admknight/admknight.github.io/actions/runs/43324291845) |
 | admknight/admknight.github.io | Verify Website Page View Counters | success | [Open](https://github.com/admknight/admknight.github.io/actions/runs/37881681254) |
@@ -32,31 +33,31 @@ Workflow success reports the GitHub Actions job outcome, not proof of every thir
 | admknight/cloudstream-personal-bundles | Validate Personal Bundles | success | [Open](https://github.com/admknight/cloudstream-personal-bundles/actions/runs/37881619493) |
 | admknight/CloudstreamExtensions | Audit 79 legacy original commit binaries (read only) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/37998351981) |
 | admknight/CloudstreamExtensions | Audit Plugin Functionality Coverage | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/49027049171) |
-| admknight/CloudstreamExtensions | Audit Published Plugin Integrity | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50471634127) |
+| admknight/CloudstreamExtensions | Audit Published Plugin Integrity | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50609079647) |
 | admknight/CloudstreamExtensions | Build Local CloudStream Plugins | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/37407254223) |
-| admknight/CloudstreamExtensions | Check Custom Provider Health | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50455908697) |
-| admknight/CloudstreamExtensions | Full Catalog Integrity Review (Read Only) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50462027055) |
+| admknight/CloudstreamExtensions | Check Custom Provider Health | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50593362168) |
+| admknight/CloudstreamExtensions | Full Catalog Integrity Review (Read Only) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50599901464) |
 | admknight/CloudstreamExtensions | Inspect immutable upstream source evidence (read only) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/37995320104) |
 | admknight/CloudstreamExtensions | One-time verified cleanup of completed branches | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/38453559597) |
-| admknight/CloudstreamExtensions | pages-build-deployment | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50446957500) |
+| admknight/CloudstreamExtensions | pages-build-deployment | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50583331563) |
 | admknight/CloudstreamExtensions | Publish Stable Release | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/37395457356) |
-| admknight/CloudstreamExtensions | Recover Failing Existing Packages (Trusted Publisher Policy) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50310030166) |
+| admknight/CloudstreamExtensions | Recover Failing Existing Packages (Trusted Publisher Policy) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50492157610) |
 | admknight/CloudstreamExtensions | Recover Individually Reviewed Existing Packages | failure | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/45692760781) |
-| admknight/CloudstreamExtensions | Recover Missing Guarded Schedules | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50420788184) |
-| admknight/CloudstreamExtensions | Recover Published Package URLs (Byte-Identical Only) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50304674455) |
+| admknight/CloudstreamExtensions | Recover Missing Guarded Schedules | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50556510214) |
+| admknight/CloudstreamExtensions | Recover Published Package URLs (Byte-Identical Only) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50489311695) |
 | admknight/CloudstreamExtensions | Replay Release Catalog Read-Only Audit | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/45721864553) |
 | admknight/CloudstreamExtensions | Screenshot Expansion Read-Only Audit | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/45721864240) |
-| admknight/CloudstreamExtensions | Sync Full Catalog Integrity Incidents | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50462132981) |
-| admknight/CloudstreamExtensions | Track published integrity incidents | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50471682937) |
-| admknight/CloudstreamExtensions | Update Aggregated Repository | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50446838766) |
+| admknight/CloudstreamExtensions | Sync Full Catalog Integrity Incidents | failure | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50600011660) |
+| admknight/CloudstreamExtensions | Track published integrity incidents | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50609134464) |
+| admknight/CloudstreamExtensions | Update Aggregated Repository | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50583148915) |
 | admknight/CloudstreamExtensions | Validate Full Integrity Incident Sync | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/37985801343) |
 | admknight/CloudstreamExtensions | Validate Guarded Publication Candidate (No Writes) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/49042041723) |
 | admknight/CloudstreamExtensions | Validate Integrity Incident Tracking | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/38456064334) |
 | admknight/CloudstreamExtensions | Validate Per-Plugin Integrity Selection (Preview Only) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/37969724236) |
 | admknight/CloudstreamExtensions | Verify final sixteen unsigned original source packages (read only) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/37999006196) |
-| admknight/CloudstreamExtensions | Verify Immutable Published Package Recovery Revisions | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50478621155) |
+| admknight/CloudstreamExtensions | Verify Immutable Published Package Recovery Revisions | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50616153333) |
 | admknight/CloudstreamExtensions | Verify nine legacy original-source packages (read only) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/37997806285) |
-| admknight/CloudstreamExtensions | Verify Published Guarded Catalog Integrity | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50474723480) |
+| admknight/CloudstreamExtensions | Verify Published Guarded Catalog Integrity | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/50612208741) |
 | admknight/CloudstreamExtensions | Verify Visitor Journeys (PR) | success | [Open](https://github.com/admknight/CloudstreamExtensions/actions/runs/37869445191) |
 | admknight/Halodrop | CI | failure | [Open](https://github.com/admknight/Halodrop/actions/runs/50280109384) |
 | admknight/Halodrop | Label pull requests | success | [Open](https://github.com/admknight/Halodrop/actions/runs/45151485778) |
@@ -66,8 +67,8 @@ Workflow success reports the GitHub Actions job outcome, not proof of every thir
 | admknight/pakistan-lunar-thursday | Build Android APK | success | [Open](https://github.com/admknight/pakistan-lunar-thursday/actions/runs/43561654356) |
 | admknight/pakistan-lunar-thursday | Emulator smoke test | success | [Open](https://github.com/admknight/pakistan-lunar-thursday/actions/runs/43561042660) |
 | admknight/pakistan-lunar-thursday | Publish permanently signed APK | success | [Open](https://github.com/admknight/pakistan-lunar-thursday/actions/runs/43562001882) |
-| admknight/pakistan-lunar-thursday | Refresh cumulative APK download counter | success | [Open](https://github.com/admknight/pakistan-lunar-thursday/actions/runs/50470727406) |
-| admknight/pakistan-lunar-thursday | Update confirmed month starts | success | [Open](https://github.com/admknight/pakistan-lunar-thursday/actions/runs/50479561629) |
+| admknight/pakistan-lunar-thursday | Refresh cumulative APK download counter | success | [Open](https://github.com/admknight/pakistan-lunar-thursday/actions/runs/50608300316) |
+| admknight/pakistan-lunar-thursday | Update confirmed month starts | success | [Open](https://github.com/admknight/pakistan-lunar-thursday/actions/runs/50594148864) |
 | admknight/Velomux | Avalonia UI feasibility spike (NOT a release) | success | [Open](https://github.com/admknight/Velomux/actions/runs/38969878143) |
 | admknight/Velomux | Build native Avalonia Windows workstation | success | [Open](https://github.com/admknight/Velomux/actions/runs/39069524216) |
 | admknight/Velomux | Build Windows test installer | success | [Open](https://github.com/admknight/Velomux/actions/runs/38974708548) |
